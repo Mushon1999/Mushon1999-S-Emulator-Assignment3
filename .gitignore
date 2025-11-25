@@ -1,0 +1,24 @@
+# Build directories
+build/
+**/build/
+submission/
+**/submission/
+target/
+**/target/
+
+# JavaFX SDK (not your code)
+javafx-sdk-21.0.2/
+
+# External libraries
+lib/
+**/lib/
+
+# Archives and binaries
+*.jar
+*.war
+*.zip
+*.tar.gz
+
+# OS junk
+.DS_Store
+__MACOSX/
